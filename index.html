@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GLOWÉ SKIN — thoughtful skincare for your everyday glow.">
+  <title>GLOWÉ SKIN | Discover Your Natural Glow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <div class="announcement">A little ritual, a lot of glow. <span>Complimentary shipping on orders over ₹1,499</span></div>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Glowé Skin home">GLOWÉ<span>SKIN</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#shop">Shop</a><a href="#ritual">Your ritual</a><a href="#ingredients">Ingredients</a><a href="#story">Our story</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="icon-btn" id="wishlistToggle" aria-label="Wishlist">♡ <span id="wishCount">0</span></button>
+      <button class="bag-btn" id="cartToggle">Bag <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">SKINCARE, MADE CONSIDERED</p>
+        <h1>Your skin.<br><em>Your kind of glow.</em></h1>
+        <p class="hero-text">Thoughtful essentials, comforting textures and uncomplicated rituals for skin that feels like you.</p>
+        <div class="hero-buttons"><a class="btn btn-dark" href="#shop">Explore the collection <span>↗</span></a><a class="text-link" href="#ritual">Find your ritual</a></div>
+        <div class="hero-note"><span class="small-star">✳</span><span>Gentle by design<br><b>Made for everyday care</b></span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="floating-note"><span>THE DAILY EDIT</span><b>Less, but<br>lovelier.</b><small>Simple steps. Thoughtful care.</small></div>
+        <div class="vertical-label">GLOWÉ SKIN · EST. 2026</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>✳ Thoughtfully selected ingredients</span><span>✳ Everyday-friendly rituals</span><span>✳ No-fuss skincare</span>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE GLOWÉ EDIT</p><h2>Find your <em>everyday essential.</em></h2></div>
+        <a class="text-link" href="#shop">Shop all products ↗</a>
+      </div>
+      <div class="shop-tools">
+        <div class="category-tabs" id="categoryTabs">
+          <button class="filter-chip active" data-category="All">All</button>
+          <button class="filter-chip" data-category="Cleanse">Cleanse</button>
+          <button class="filter-chip" data-category="Treat">Treat</button>
+          <button class="filter-chip" data-category="Moisturize">Moisturize</button>
+          <button class="filter-chip" data-category="Protect">Protect</button>
+        </div>
+        <div class="shop-controls">
+          <input id="productSearch" type="search" placeholder="Search the collection…" aria-label="Search products">
+          <select id="sortProducts" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="ritual-section" id="ritual">
+      <div class="ritual-image"></div>
+      <div class="ritual-copy">
+        <p class="eyebrow">A ROUTINE THAT FEELS RIGHT</p>
+        <h2>Good skin days<br>start with <em>good rituals.</em></h2>
+        <p>Skincare doesn't need to be complicated. Build a simple morning and evening routine around your preferences and keep the steps that work for you.</p>
+        <button class="btn btn-light" id="openQuiz">Build my routine <span>↗</span></button>
+        <p class="fine-print">A general beauty guide, not a medical skin assessment.</p>
+      </div>
+    </section>
+
+    <section class="section ingredient-section" id="ingredients">
+      <div class="section-heading">
+        <div><p class="eyebrow">KNOW WHAT YOU USE</p><h2>Good ingredients.<br><em>Clear intentions.</em></h2></div>
+        <p class="heading-description">A little ingredient knowledge can make choosing your skincare feel simpler.</p>
+      </div>
+      <div class="ingredient-grid">
+        <article class="ingredient-card"><span>01 / HYDRATE</span><h3>Hyaluronic Acid</h3><p>A humectant that helps attract and hold water in the skin's surface layers.</p></article>
+        <article class="ingredient-card"><span>02 / SUPPORT</span><h3>Niacinamide</h3><p>A form of vitamin B3 used in skincare to support the skin barrier and even-looking tone.</p></article>
+        <article class="ingredient-card"><span>03 / COMFORT</span><h3>Ceramides</h3><p>Lipids that help support the skin barrier and reduce moisture loss.</p></article>
+        <article class="ingredient-card"><span>04 / PROTECT</span><h3>Vitamin C</h3><p>An antioxidant ingredient often used in daytime routines alongside sunscreen.</p></article>
+      </div>
+      <p class="disclaimer">Ingredient information is general education. Check product labels, patch test new products, and seek professional advice for persistent irritation or skin concerns.</p>
+    </section>
+
+    <section class="quote-section" id="story">
+      <p class="eyebrow">A NOTE FROM GLOWÉ</p><h2>“Care should feel like<br><em>coming back to yourself.”</em></h2>
+      <p>We believe in considered formulas, simple routines and making space for small moments of care.</p>
+      <a href="#shop" class="text-link">Meet your new essentials ↗</a>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow">THE GLOW LETTER</p><h2>A softer start<br>to your inbox.</h2><p>New rituals, ingredient notes and little moments of inspiration.</p></div>
+      <form id="newsletterForm" class="newsletter-form"><label for="newsletterEmail">Your email address</label><div><input id="newsletterEmail" type="email" placeholder="you@example.com" required><button type="submit">Join us ↗</button></div><small>By subscribing, you agree to receive brand updates. Unsubscribe anytime.</small></form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo footer-logo" href="#home">GLOWÉ<span>SKIN</span></a>
+    <p>Discover your natural glow.</p>
+    <div class="footer-links"><a href="#shop">Shop</a><a href="#ritual">Your ritual</a><a href="#ingredients">Ingredients</a><a href="mailto:hello@gloweskin.example">Contact</a></div>
+    <small>© 2026 GLOWÉ SKIN. Demo storefront for learning and portfolio use.</small>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="side-panel" id="cartPanel" aria-label="Shopping bag">
+    <div class="panel-head"><h3>Your bag <span id="bagHeadingCount">(0)</span></h3><button class="close-panel" data-close>×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-state">Your bag is waiting for something lovely.</p></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><b id="cartSubtotal">₹0</b></div><p>Shipping and taxes calculated at checkout.</p><button class="btn btn-dark full" id="checkoutBtn">Continue to checkout</button><small class="fine-print">Demo checkout only — no payment is collected.</small></div>
+  </aside>
+
+  <aside class="side-panel" id="wishlistPanel" aria-label="Wishlist">
+    <div class="panel-head"><h3>Your wishlist</h3><button class="close-panel" data-close>×</button></div>
+    <div id="wishlistItems" class="cart-items"><p class="empty-state">Save the pieces you love.</p></div>
+  </aside>
+
+  <div class="modal" id="quizModal" role="dialog" aria-modal="true" aria-labelledby="quizTitle">
+    <div class="modal-card quiz-card">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <p class="eyebrow">YOUR GLOWÉ RITUAL</p><h2 id="quizTitle">Let's keep it <em>simple.</em></h2>
+      <div id="quizContent">
+        <p class="quiz-intro">A few quick preferences will help us suggest a general routine to explore.</p>
+        <label for="skinType">Which best describes how your skin usually feels?</label>
+        <select id="skinType"><option>Balanced / not sure</option><option>Often feels dry or tight</option><option>Often feels oily or shiny</option><option>Combination (some areas oily, some dry)</option><option>Often feels sensitive</option></select>
+        <label for="skinGoal">What would you most like to focus on?</label>
+        <select id="skinGoal"><option>Everyday hydration</option><option>Simple, minimal routine</option><option>Uneven-looking tone</option><option>Comfort and barrier support</option></select>
+        <button class="btn btn-dark full" id="generateRoutine">See my suggested routine ↗</button>
+      </div>
+      <div id="quizResult" class="quiz-result" hidden></div>
+      <p class="disclaimer">Suggestions are general cosmetic guidance, not diagnosis or treatment. Introduce products gradually and follow their labels.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-card">
+      <button class="modal-close" data-close aria-label="Close">×</button><p class="eyebrow">ALMOST YOURS</p><h2 id="checkoutTitle">Demo <em>checkout.</em></h2>
+      <p>This is a frontend demo. No payment, order, or personal information will be sent or stored.</p>
+      <label for="checkoutName">Name</label><input id="checkoutName" placeholder="Your name">
+      <label for="checkoutEmail">Email</label><input id="checkoutEmail" type="email" placeholder="you@example.com">
+      <button class="btn btn-dark full" id="placeDemoOrder">Place demo order</button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
